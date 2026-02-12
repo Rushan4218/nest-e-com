@@ -1,0 +1,10 @@
+dist
+.git
+node_modules
+.env*
+Dockerfile
+.dockerignore
+uploads
+.DS_Store
+Thumbs.db
+uploads
